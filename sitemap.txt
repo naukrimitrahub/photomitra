@@ -1,0 +1,9 @@
+https://photomitra.netlify.app/index.html
+https://photomitra.netlify.app/compress.html
+https://photomitra.netlify.app/govt-form-resizer.html
+https://photomitra.netlify.app/resize.html
+https://photomitra.netlify.app/convert.html
+https://photomitra.netlify.app/crop.html
+https://photomitra.netlify.app/rotate.html
+https://photomitra.netlify.app/watermark.html
+https://photomitra.netlify.app/privacy.html
