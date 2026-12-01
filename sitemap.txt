@@ -7,3 +7,7 @@ https://photomitra.netlify.app/crop.html
 https://photomitra.netlify.app/rotate.html
 https://photomitra.netlify.app/watermark.html
 https://photomitra.netlify.app/privacy.html
+https://photomitra.netlify.app/background-remover.html
+https://photomitra.netlify.app/ai-photo-enhancer.html
+https://photomitra.netlify.app/photo-to-text.html
+https://photomitra.netlify.app/voice-typing.html
