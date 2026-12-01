@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-const q=s=>document.querySelector(s), kind=document.body.dataset.ai, say=(en,hi)=>{q('#status').textContent=document.documentElement.lang==='hi'?hi:en;};
+let statusPair=null; const q=s=>document.querySelector(s), kind=document.body.dataset.ai, say=(en,hi)=>{statusPair=[en,hi];q('#status').textContent=document.documentElement.lang==='hi'?hi:en;}; q('#language').addEventListener('click',()=>{if(statusPair)say(...statusPair);else if(kind==='voice-typing')say('Ready. Start the microphone to dictate.','तैयार। बोलकर लिखने के लिए माइक शुरू करें।');});
 let original=null,cutout=null,result=null,session=null,sessionPromise=null,active=false,recognition=null,worker=null;
 const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;};
 const save=(blob,name)=>{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),10000);};
